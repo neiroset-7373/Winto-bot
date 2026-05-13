@@ -1,0 +1,7 @@
+customtkinter
+pyttsx3
+wikipedia
+speechrecognition
+sounddevice
+numpy
+Pillow

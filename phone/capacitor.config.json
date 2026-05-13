@@ -1,0 +1,14 @@
+{
+  "appId": "com.wintozo.wintobot",
+  "appName": "Winto Bot",
+  "webDir": ".",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "buildOptions": {
+      "keystorePath": "wintobot.keystore",
+      "keystoreAlias": "wintobot"
+    }
+  }
+}

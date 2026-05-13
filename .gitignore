@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# History
+computer/history.json
+
+# Node
+phone/node_modules/
+phone/dist/
+phone/.capacitor/
+
+# Android
+phone/android/.gradle/
+phone/android/app/build/
+phone/android/app/release/
+phone/local.properties
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

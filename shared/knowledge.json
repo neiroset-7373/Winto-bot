@@ -1,0 +1,29 @@
+{
+  "corporate": {
+    "Spidi Clicker": "Spidi Clicker — это игра-кликер, основанная на React от Wintozo Corporation. Доступна на телефонах и компьютерах. Официальный релиз состоялся 8 апреля 2026 года в знак примирения между Wintozo Corporation и Spidi. Роли: Wintozo Corporation (идея, разработка, управление кодом), Spidi (главный герой, иконки, музыка).",
+    "Wintozo Messenger": "Wintozo Messenger — проект в стиле Frutiger Aero (июль 2025). Возобновлен 21 марта 2026 года. После версии 1.0 возникли проблемы с серверами, версия 1.1 выпущена не была.",
+    "SpidiOS": "SpidiOS — симулятор «Spidi Phone». В январе 2026 года в Qwerty Corp разрабатывались только беты (1.1 Beta 1, 2, 3). Из-за ссоры между Qwerty Corp и Spidi релиз от Wintozo не вышел. В феврале 2026 года проект перешел к Spidi и вышел официально (один HTML-файл). К Wintozo не относится."
+  },
+  "projects": [
+    "Spidi Clicker",
+    "Wintozo Messenger",
+    "Winto Bot",
+    "QwertyOS",
+    "QwerUI",
+    "SpidiOS"
+  ],
+  "official_links": {
+    "Max": "https://max.ru/join/fFVAt8FXyiJp-hZIu0zkofmhiVnA8JmKpfKX6m6dUl0",
+    "Telegram": "https://t.me/releaseSpidiOSby_qwerty"
+  },
+  "tts": {
+    "url_replacement": "Ссылка доступна в интерфейсе бота."
+  },
+  "welcome": {
+    "desktop": "Добро пожаловать в Winto Bot!\n\nЯ — официальный голосовой ассистент Wintozo Corporation.\n\nВозможности:\n- Голосовой ввод и вывод\n- Поиск информации\n- Данные о проектах Wintozo\n\nНажмите на микрофон для голосового ввода. Нажмите VOICE для автоозвучки.",
+    "mobile": "WINTO BOT MOBILE\n\nОфициальный голосовой ассистент Wintozo Corporation.\n\nВозможности:\n- Голосовой ввод и вывод\n- Поиск информации\n- Данные о проектах Wintozo\n\nНажмите микрофон для голосового ввода. Включите автоозвучку для голосовых ответов."
+  },
+  "wikipedia": {
+    "help": "Я использую систему поиска информации. Спросите «что такое [тема]» или «кто такой [человек]», и я найду ответ."
+  }
+}
